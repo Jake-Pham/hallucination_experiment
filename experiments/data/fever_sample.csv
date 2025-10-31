@@ -1,0 +1,6 @@
+claim,label,evidence
+"The Eiffel Tower is located in Paris, France.",SUPPORTS,
+Albert Einstein invented the telephone.,REFUTES,
+Mount Everest is the tallest mountain on Earth.,SUPPORTS,
+The Pacific Ocean is smaller than the Atlantic Ocean.,REFUTES,
+The existence of aliens visiting Earth is conclusively proven.,NOT ENOUGH INFO,
